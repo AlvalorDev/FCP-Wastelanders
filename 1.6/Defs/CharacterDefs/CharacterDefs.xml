@@ -87,7 +87,7 @@
             <li Class="FCP.Core.CharacterAppearanceDefinition">
                 <hairColor>(80, 80, 60)</hairColor>
                 <hairDef>FCP_Hair_Balding</hairDef>
-                <beardDef>NoBeard</beardDef>
+                <beardDef>FCP_Beard_Rough_Beard</beardDef>
                 <skinColorOverride>(200, 170, 130)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Male</bodyTypeDef>
@@ -117,7 +117,7 @@
             <li Class="FCP.Core.CharacterAppearanceDefinition">
                 <hairColor>(60, 40, 30)</hairColor>
                 <hairDef>FCP_Hair_Buzz_Cut</hairDef>
-                <beardDef>NoBeard</beardDef>
+                <beardDef>FCP_Beard_Goatee</beardDef>
                 <skinColorOverride>(160, 120, 80)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Male</bodyTypeDef>
@@ -177,7 +177,7 @@
             <li Class="FCP.Core.CharacterAppearanceDefinition">
                 <hairColor>(200, 200, 180)</hairColor>
                 <hairDef>FCP_Hair_Buzz_Cut</hairDef>
-                <beardDef>NoBeard</beardDef>
+                <beardDef>FCP_Beard_Mephistopheles</beardDef>
                 <skinColorOverride>(230, 210, 180)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Male</bodyTypeDef>
@@ -509,7 +509,7 @@
             <li Class="FCP.Core.CharacterAppearanceDefinition">
                 <hairColor>(30, 25, 20)</hairColor>
                 <hairDef>FCP_Hair_Shaggy_Suave</hairDef>
-                <beardDef>Goatee</beardDef>
+                <beardDef>FCP_Beard_Chin_Dusting</beardDef>
                 <skinColorOverride>(100, 75, 55)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Male</bodyTypeDef>
@@ -539,7 +539,7 @@
             <li Class="FCP.Core.CharacterAppearanceDefinition">
                 <hairColor>(80, 60, 40)</hairColor>
                 <hairDef>FCP_Hair_Buzz_Cut</hairDef>
-                <beardDef>Moustache</beardDef>
+                <beardDef>FCP_Beard_The_Gentleman</beardDef>
                 <skinColorOverride>(90, 65, 50)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Male</bodyTypeDef>
@@ -901,7 +901,7 @@
             <li Class="FCP.Core.CharacterAppearanceDefinition">
                 <hairColor>(200, 200, 200)</hairColor>
                 <hairDef>FCP_Hair_Balding</hairDef>
-                <beardDef>NoBeard</beardDef>
+                <beardDef>FCP_Beard_Gunslinger</beardDef>
                 <skinColorOverride>(210, 180, 150)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Male</bodyTypeDef>
@@ -1021,7 +1021,7 @@
             <li Class="FCP.Core.CharacterAppearanceDefinition">
                 <hairColor>(120, 100, 80)</hairColor>
                 <hairDef>FCP_Hair_Mangy</hairDef>
-                <beardDef>NoBeard</beardDef>
+                <beardDef>FCP_Beard_Survivalist</beardDef>
                 <skinColorOverride>(195, 160, 125)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Thin</bodyTypeDef>
@@ -1869,7 +1869,7 @@
             <li Class="FCP.Core.CharacterAppearanceDefinition">
                 <hairColor>(70, 55, 40)</hairColor>
                 <hairDef>FCP_Hair_Sarge</hairDef>
-                <beardDef>Full</beardDef>
+                <beardDef>FCP_Beard_Survivalist</beardDef>
                 <skinColorOverride>(110, 80, 55)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Male</bodyTypeDef>
@@ -2142,7 +2142,7 @@
             <li Class="FCP.Core.CharacterAppearanceDefinition">
                 <hairColor>(110, 85, 55)</hairColor>
                 <hairDef>FCP_Hair_Waster</hairDef>
-                <beardDef>NoBeard</beardDef>
+                <beardDef>FCP_Beard_Rough_Beard</beardDef>
                 <skinColorOverride>(205, 170, 140)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Thin</bodyTypeDef>
@@ -2384,7 +2384,7 @@
             <li Class="FCP.Core.CharacterAppearanceDefinition">
                 <hairColor>(110, 90, 70)</hairColor>
                 <hairDef>FCP_Hair_Clean_Cut</hairDef>
-                <beardDef>Moustache</beardDef>
+                <beardDef>FCP_Beard_Stranded</beardDef>
                 <skinColorOverride>(200, 165, 130)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Male</bodyTypeDef>
@@ -2759,7 +2759,7 @@
             <li Class="FCP.Core.CharacterAppearanceDefinition">
                 <hairColor>(150, 145, 140)</hairColor>
                 <hairDef>FCP_Hair_Sarge</hairDef>
-                <beardDef>Full</beardDef>
+                <beardDef>FCP_Beard_Bar_Brawler</beardDef>
                 <skinColorOverride>(195, 155, 120)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Male</bodyTypeDef>
@@ -2957,7 +2957,7 @@
             <li Class="FCP.Core.CharacterAppearanceDefinition">
                 <hairColor>(90, 80, 70)</hairColor>
                 <hairDef>FCP_Hair_Balding</hairDef>
-                <beardDef>Moustache</beardDef>
+                <beardDef>FCP_Beard_Slickster</beardDef>
                 <skinColorOverride>(195, 160, 125)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Male</bodyTypeDef>
@@ -3224,7 +3224,7 @@
             <li Class="FCP.Core.CharacterAppearanceDefinition">
                 <hairColor>(140, 140, 140)</hairColor>
                 <hairDef>FCP_Hair_Clean_Cut</hairDef>
-                <beardDef>NoBeard</beardDef>
+                <beardDef>FCP_Beard_Rough_Beard</beardDef>
                 <skinColorOverride>(205, 175, 145)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Male</bodyTypeDef>
@@ -3254,7 +3254,7 @@
             <li Class="FCP.Core.CharacterAppearanceDefinition">
                 <hairColor>(170, 165, 160)</hairColor>
                 <hairDef>FCP_Hair_Comb_Over</hairDef>
-                <beardDef>NoBeard</beardDef>
+                <beardDef>FCP_Beard_Mans_Man</beardDef>
                 <skinColorOverride>(195, 160, 125)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Thin</bodyTypeDef>
@@ -4796,7 +4796,7 @@
             <li Class="FCP.Core.CharacterAppearanceDefinition">
                 <hairColor>(50, 35, 25)</hairColor>
                 <hairDef>FCP_Hair_Shaggy_Suave</hairDef>
-                <beardDef>Stubble</beardDef>
+                <beardDef>FCP_Beard_Mephistopheles</beardDef>
                 <skinColorOverride>(190, 150, 115)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Male</bodyTypeDef>
@@ -4826,7 +4826,7 @@
             <li Class="FCP.Core.CharacterAppearanceDefinition">
                 <hairColor>(30, 30, 30)</hairColor>
                 <hairDef>FCP_Hair_Buzz_Cut</hairDef>
-                <beardDef>Stubble</beardDef>
+                <beardDef>FCP_Beard_Mans_Man</beardDef>
                 <skinColorOverride>(150, 110, 85)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Male</bodyTypeDef>
