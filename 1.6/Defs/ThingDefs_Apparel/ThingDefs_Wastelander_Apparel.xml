@@ -2778,7 +2778,7 @@
 
 	<!-- Leather Armor -->
 
-	<ThingDef ParentName="FCP_Apparel_Makeable_Base">
+	<ThingDef ParentName="FCP_Armor_Machineable_Base">
 		<defName>FCP_Apparel_Leather_Armor</defName>
 		<label>Leather Armor</label>
 		<description>Leather armor is a type of armor composed of various pieces of tanned animal hide stitched together. While providing less protection than metal armor, leather armor is lighter and easier to produce.</description>

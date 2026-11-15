@@ -580,7 +580,7 @@
 
     <!-- Assault Gasmask -->
 
-    <ThingDef ParentName="FCP_Hat_Makeable_Base">
+    <ThingDef ParentName="FCP_Armor_Helmet_Makeable_Base">
         <defName>FCP_Apparel_Assault_Gas_Mask</defName>
         <description>An armored gasmask worn underneath a cloth hood. It provides decent protection against bullets and hazardous gases and similar substances and is most often worn by raiders.</description>
         <label>Assault Gasmask</label>
@@ -599,9 +599,6 @@
             <Cloth>15</Cloth>
             <Steel>10</Steel>
         </costList>
-        <thingCategories>
-            <li>ApparelArmor</li>
-        </thingCategories>
         <statBases>
             <MaxHitPoints>200</MaxHitPoints>
             <WorkToMake>4000</WorkToMake>
