@@ -65,6 +65,9 @@
 					<FCP_Pawnkind_Wastelander_Citizen>10</FCP_Pawnkind_Wastelander_Citizen>
 					<FCP_Pawnkind_Wastelander_Caravan_Guard>3</FCP_Pawnkind_Wastelander_Caravan_Guard>
 					<FCP_Pawnkind_Protectron MayRequire="Rick.FCP.Robotics">2</FCP_Pawnkind_Protectron>
+					<FCP_Pawnkind_Armored_Wastelander_T45_Rusty_Power_Armor MayRequire="Rick.FCP.PowerArmor">0.1</FCP_Pawnkind_Armored_Wastelander_T45_Rusty_Power_Armor>
+					<FCP_Pawnkind_Armored_Wastelander_T51_Power_Armor MayRequire="Rick.FCP.PowerArmor">0.03</FCP_Pawnkind_Armored_Wastelander_T51_Power_Armor>
+					<FCP_Pawnkind_Armored_Wastelander_T60_Power_Armor MayRequire="Rick.FCP.PowerArmor">0.02</FCP_Pawnkind_Armored_Wastelander_T60_Power_Armor>
 				</options>
 			</li>
 			<li>
@@ -95,6 +98,9 @@
 					<FCP_Pawnkind_Wastelander_Citizen>15</FCP_Pawnkind_Wastelander_Citizen>
 					<FCP_Pawnkind_Wastelander_Caravan_Guard>3</FCP_Pawnkind_Wastelander_Caravan_Guard>
 					<FCP_Pawnkind_Ghoul_Wastelander MayRequire="Rick.FCP.Ghouls">3</FCP_Pawnkind_Ghoul_Wastelander>
+					<FCP_Pawnkind_Armored_Wastelander_T45_Rusty_Power_Armor MayRequire="Rick.FCP.PowerArmor">0.1</FCP_Pawnkind_Armored_Wastelander_T45_Rusty_Power_Armor>
+					<FCP_Pawnkind_Armored_Wastelander_T51_Power_Armor MayRequire="Rick.FCP.PowerArmor">0.03</FCP_Pawnkind_Armored_Wastelander_T51_Power_Armor>
+					<FCP_Pawnkind_Armored_Wastelander_T60_Power_Armor MayRequire="Rick.FCP.PowerArmor">0.02</FCP_Pawnkind_Armored_Wastelander_T60_Power_Armor>
 					<FCP_Pawnkind_Protectron MayRequire="Rick.FCP.Robotics">2</FCP_Pawnkind_Protectron>
 				</options>
 			</li>

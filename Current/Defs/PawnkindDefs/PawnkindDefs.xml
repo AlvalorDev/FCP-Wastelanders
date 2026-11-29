@@ -263,6 +263,156 @@
         <pawnGroupDevelopmentStage>Adult</pawnGroupDevelopmentStage>
     </PawnKindDef>
 
+    <!-- Rusty T-45 Power Armor -->
+
+    <PawnKindDef ParentName="FCP_WastelanderkindBase" MayRequire="Rick.FCP.PowerArmor">
+        <defName>FCP_Pawnkind_Armored_Wastelander_T45_Rusty_Power_Armor</defName>
+        <label>Wastelander</label>
+        <combatPower>130</combatPower>
+        <itemQuality>Poor</itemQuality>
+        <gearHealthRange>0.4~1.0</gearHealthRange>
+        <apparelMoney>200~400</apparelMoney>
+        <apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+        <apparelTags>
+            <li>FCP_Wastelander_Apparel</li>
+        </apparelTags>
+        <apparelRequired>
+            <li>FCP_Apparel_Power_Armor_Frame</li>
+            <li>FCP_Apparel_Power_Armor_T45Armor_Rusty</li>
+            <li>FCP_Apparel_Power_Armor_T45_Helmet_Rusty</li>
+        </apparelRequired>
+        <weaponMoney>1200</weaponMoney>
+        <weaponTags>
+            <li>GunHeavy</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Assault_Rifle</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Minigun_FO3</li>
+        </weaponTags>
+        <forcedTraits>
+            <li>FCP_Trait_Power_Armor_Trained</li>
+        </forcedTraits>
+        <requiredWorkTags>
+            <li>Violent</li>
+        </requiredWorkTags>
+        <techHediffsMoney>50~50</techHediffsMoney>
+        <techHediffsTags>
+            <li>Poor</li>
+        </techHediffsTags>
+        <techHediffsChance>0.03</techHediffsChance>
+        <initialWillRange>1~3</initialWillRange>
+        <initialResistanceRange>15~24</initialResistanceRange>
+        <backstoryFiltersOverride>
+            <li>
+                <categoriesChildhood>
+                    <li>FCP_Backstory_Wastelander_Child</li>
+                </categoriesChildhood>
+                <categoriesAdulthood>
+                    <li>FCP_Backstory_Wastelander</li>
+                </categoriesAdulthood>
+            </li>
+        </backstoryFiltersOverride>
+        <pawnGroupDevelopmentStage>Adult</pawnGroupDevelopmentStage>
+    </PawnKindDef>
+
+    <!-- T-51 Power Armor -->
+
+    <PawnKindDef ParentName="FCP_WastelanderkindBase" MayRequire="Rick.FCP.PowerArmor">
+        <defName>FCP_Pawnkind_Armored_Wastelander_T51_Power_Armor</defName>
+        <label>Wastelander</label>
+        <combatPower>160</combatPower>
+        <itemQuality>Poor</itemQuality>
+        <gearHealthRange>0.4~1.0</gearHealthRange>
+        <apparelMoney>200~400</apparelMoney>
+        <apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+        <apparelTags>
+            <li>FCP_Wastelander_Apparel</li>
+        </apparelTags>
+        <apparelRequired>
+            <li>FCP_Apparel_Power_Armor_Frame</li>
+            <li>FCP_Apparel_Power_Armor_T51Armor</li>
+            <li>FCP_Apparel_Power_Armor_T51_Helmet</li>
+        </apparelRequired>
+        <weaponMoney>1200</weaponMoney>
+        <weaponTags>
+            <li>GunHeavy</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Assault_Rifle</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Minigun_FO3</li>
+        </weaponTags>
+        <forcedTraits>
+            <li>FCP_Trait_Power_Armor_Trained</li>
+        </forcedTraits>
+        <requiredWorkTags>
+            <li>Violent</li>
+        </requiredWorkTags>
+        <techHediffsMoney>50~50</techHediffsMoney>
+        <techHediffsTags>
+            <li>Poor</li>
+        </techHediffsTags>
+        <techHediffsChance>0.03</techHediffsChance>
+        <initialWillRange>1~3</initialWillRange>
+        <initialResistanceRange>15~24</initialResistanceRange>
+        <backstoryFiltersOverride>
+            <li>
+                <categoriesChildhood>
+                    <li>FCP_Backstory_Wastelander_Child</li>
+                </categoriesChildhood>
+                <categoriesAdulthood>
+                    <li>FCP_Backstory_Wastelander</li>
+                </categoriesAdulthood>
+            </li>
+        </backstoryFiltersOverride>
+        <pawnGroupDevelopmentStage>Adult</pawnGroupDevelopmentStage>
+    </PawnKindDef>
+
+    <!-- T-60 Power Armor -->
+
+    <PawnKindDef ParentName="FCP_WastelanderkindBase" MayRequire="Rick.FCP.PowerArmor">
+        <defName>FCP_Pawnkind_Armored_Wastelander_T60_Power_Armor</defName>
+        <label>Wastelander</label>
+        <combatPower>180</combatPower>
+        <itemQuality>Poor</itemQuality>
+        <gearHealthRange>0.4~1.0</gearHealthRange>
+        <apparelMoney>200~400</apparelMoney>
+        <apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+        <apparelTags>
+            <li>FCP_Wastelander_Apparel</li>
+        </apparelTags>
+        <apparelRequired>
+            <li>FCP_Apparel_Power_Armor_Frame</li>
+            <li>FCP_Apparel_Power_Armor_T60Armor</li>
+            <li>FCP_Apparel_Power_Armor_T60_Helmet</li>
+        </apparelRequired>
+        <weaponMoney>1200</weaponMoney>
+        <weaponTags>
+            <li>GunHeavy</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Assault_Rifle</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Minigun_FO3</li>
+        </weaponTags>
+        <forcedTraits>
+            <li>FCP_Trait_Power_Armor_Trained</li>
+        </forcedTraits>
+        <requiredWorkTags>
+            <li>Violent</li>
+        </requiredWorkTags>
+        <techHediffsMoney>50~50</techHediffsMoney>
+        <techHediffsTags>
+            <li>Poor</li>
+        </techHediffsTags>
+        <techHediffsChance>0.03</techHediffsChance>
+        <initialWillRange>1~3</initialWillRange>
+        <initialResistanceRange>15~24</initialResistanceRange>
+        <backstoryFiltersOverride>
+            <li>
+                <categoriesChildhood>
+                    <li>FCP_Backstory_Wastelander_Child</li>
+                </categoriesChildhood>
+                <categoriesAdulthood>
+                    <li>FCP_Backstory_Wastelander</li>
+                </categoriesAdulthood>
+            </li>
+        </backstoryFiltersOverride>
+        <pawnGroupDevelopmentStage>Adult</pawnGroupDevelopmentStage>
+    </PawnKindDef>
+
     <!--___ Rivet City Citizens ___-->
 
     <!-- Rivet City Security -->
