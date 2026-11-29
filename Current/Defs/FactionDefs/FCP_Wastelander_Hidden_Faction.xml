@@ -366,6 +366,22 @@
                     <li>FCP_Character_SuperMutant_Erickson</li>
                 </characterDefs>
             </li>
+
+            <!-- Grahm -->
+
+            <li Class="FCP.Core.GroupMakerWithCustomTraderChar" MayRequire="Rick.FCP.SuperMutants">
+                <kindDef>Trader</kindDef>
+                <traderKind>FCP_Caravan_Grahm</traderKind>
+                <traders>
+                    <FCP_Unique_PawnKind_Grahm>1</FCP_Unique_PawnKind_Grahm>
+                </traders>
+                <carriers>
+                    <FCP_Animal_Brahmin>1</FCP_Animal_Brahmin>
+                </carriers>
+                <characterDefs>
+                    <li>FCP_Character_SuperMutant_Grahm</li>
+                </characterDefs>
+            </li>
         </pawnGroupMakers>
         <modExtensions Inherit="False">
             <li Class="FCP.Factions.FactionExtension_HiddenFactionHasCaravans" />
