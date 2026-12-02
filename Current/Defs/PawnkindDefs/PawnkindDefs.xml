@@ -276,6 +276,7 @@
         <apparelTags>
             <li>FCP_Wastelander_Apparel</li>
         </apparelTags>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li>FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_Power_Armor_T45Armor_Rusty</li>
@@ -326,6 +327,7 @@
         <apparelTags>
             <li>FCP_Wastelander_Apparel</li>
         </apparelTags>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li>FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_Power_Armor_T51Armor</li>
@@ -376,6 +378,7 @@
         <apparelTags>
             <li>FCP_Wastelander_Apparel</li>
         </apparelTags>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li>FCP_Apparel_Power_Armor_Frame</li>
             <li>FCP_Apparel_Power_Armor_T60Armor</li>

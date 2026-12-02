@@ -26,11 +26,6 @@
 				<li>FCP_Combat_Armor</li>
 			</tags>
 		</apparel>
-		<comps>
-			<li Class="FCP.Core.CompProperties_LabelColored">
-				<rarity>Rare</rarity>
-			</li>
-		</comps>
 	</ThingDef>
 
 	<!-- Rivet City Security Armor -->
@@ -50,11 +45,6 @@
 				<li>FCP_Combat_Armor</li>
 			</tags>
 		</apparel>
-		<comps>
-			<li Class="FCP.Core.CompProperties_LabelColored">
-				<rarity>Rare</rarity>
-			</li>
-		</comps>
 	</ThingDef>
 
 	<!-- Combat Armor Light -->
@@ -69,6 +59,7 @@
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>5</Crafting>
 			</skillRequirements>
@@ -128,6 +119,7 @@
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>6</Crafting>
 			</skillRequirements>
@@ -186,6 +178,7 @@
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>7</Crafting>
 			</skillRequirements>
@@ -247,6 +240,7 @@
 			<li>Armor</li>
 		</tradeTags>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>8</Crafting>
 			</skillRequirements>
@@ -311,6 +305,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>9</Crafting>
 			</skillRequirements>
@@ -379,6 +374,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -445,6 +441,7 @@
 			<EquipDelay>3</EquipDelay>
 		</statBases>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -489,6 +486,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -551,6 +549,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -604,6 +603,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -658,6 +658,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -712,6 +713,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -771,6 +773,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -824,6 +827,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -884,6 +888,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -943,6 +948,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -997,6 +1003,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1052,6 +1059,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1110,6 +1118,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1169,6 +1178,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1228,6 +1238,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1295,6 +1306,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1361,6 +1373,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1420,6 +1433,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1487,6 +1501,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1556,6 +1571,7 @@
 		</statBases>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1598,6 +1614,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1651,6 +1668,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1703,6 +1721,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1756,6 +1775,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1808,6 +1828,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1855,6 +1876,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1907,6 +1929,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -1968,6 +1991,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -2030,6 +2054,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -2083,6 +2108,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -2144,6 +2170,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -2197,6 +2224,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -2252,6 +2280,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -2308,6 +2337,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -2365,6 +2395,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -2424,6 +2455,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -2473,6 +2505,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -2523,6 +2556,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -2581,6 +2615,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -2632,6 +2667,7 @@
 			<drawSize>0.90</drawSize>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -2681,6 +2717,7 @@
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>3</Crafting>
 			</skillRequirements>
@@ -2739,6 +2776,7 @@
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
@@ -2799,6 +2837,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>3</Crafting>
 			</skillRequirements>
@@ -2852,6 +2891,7 @@
 		</graphicData>
 		<smeltable>false</smeltable>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<skillRequirements>
 				<Crafting>3</Crafting>
 			</skillRequirements>

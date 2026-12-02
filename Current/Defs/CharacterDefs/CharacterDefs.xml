@@ -1903,7 +1903,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(120, 88, 62)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
-                <bodyTypeDef>Male</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
             <!-- Family -->
             <li Class="FCP.Core.CharacterRelationDefinition">
@@ -2072,7 +2072,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(195, 160, 125)</skinColorOverride>
                 <headTypeDef>Female_AverageNormal</headTypeDef>
-                <bodyTypeDef>Female</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
             <!-- Family -->
             <li Class="FCP.Core.CharacterRelationDefinition">
@@ -2585,7 +2585,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(200, 165, 130)</skinColorOverride>
                 <headTypeDef>Female_AverageNormal</headTypeDef>
-                <bodyTypeDef>Female</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
             <!-- Family -->
             <li Class="FCP.Core.CharacterRelationDefinition">
@@ -2629,7 +2629,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(195, 160, 130)</skinColorOverride>
                 <headTypeDef>Female_AverageNormal</headTypeDef>
-                <bodyTypeDef>Female</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
             <!-- Family -->
             <li Class="FCP.Core.CharacterRelationDefinition">
@@ -2673,7 +2673,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(200, 165, 130)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
-                <bodyTypeDef>Male</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
             <!-- Family -->
             <li Class="FCP.Core.CharacterRelationDefinition">
@@ -2717,7 +2717,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(200, 165, 130)</skinColorOverride>
                 <headTypeDef>Female_AverageNormal</headTypeDef>
-                <bodyTypeDef>Female</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
             <!-- Family -->
             <li Class="FCP.Core.CharacterRelationDefinition">
@@ -3918,7 +3918,7 @@
                 <lastName>MacCready</lastName>
                 <nickname>MacCready</nickname>
                 <gender>Male</gender>
-                <age>13</age>
+                <age>12</age>
                 <developmentalStage>Child</developmentalStage>
             </li>
             <!-- Appearance -->
@@ -3928,7 +3928,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(200, 175, 155)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
-                <bodyTypeDef>Thin</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
             <!-- Signature Weapon -->
             <li Class="FCP.Core.CharacterUniqueItemDefinition" MayRequire="Rick.FCP.BallisticWeapons">
@@ -3953,7 +3953,7 @@
                 <lastName />
                 <nickname>Joseph</nickname>
                 <gender>Male</gender>
-                <age>15</age>
+                <age>12</age>
                 <developmentalStage>Child</developmentalStage>
             </li>
             <!-- Appearance -->
@@ -3963,7 +3963,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(115, 80, 55)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
-                <bodyTypeDef>Male</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
         </definitions>
     </FCP.Core.CharacterDef>
@@ -3994,7 +3994,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(115, 80, 55)</skinColorOverride>
                 <headTypeDef>Female_AverageNormal</headTypeDef>
-                <bodyTypeDef>Female</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
             <!-- Family -->
             <li Class="FCP.Core.CharacterRelationDefinition">
@@ -4034,7 +4034,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(205, 170, 140)</skinColorOverride>
                 <headTypeDef>Female_AverageNormal</headTypeDef>
-                <bodyTypeDef>Female</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
         </definitions>
     </FCP.Core.CharacterDef>
@@ -4055,7 +4055,7 @@
                 <lastName />
                 <nickname>Knick Knack</nickname>
                 <gender>Male</gender>
-                <age>14</age>
+                <age>12</age>
                 <developmentalStage>Child</developmentalStage>
             </li>
             <!-- Appearance -->
@@ -4065,7 +4065,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(200, 165, 130)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
-                <bodyTypeDef>Male</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
         </definitions>
     </FCP.Core.CharacterDef>
@@ -4086,7 +4086,7 @@
                 <lastName />
                 <nickname>Knock Knock</nickname>
                 <gender>Female</gender>
-                <age>14</age>
+                <age>12</age>
                 <developmentalStage>Child</developmentalStage>
             </li>
             <!-- Appearance -->
@@ -4096,7 +4096,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(200, 165, 130)</skinColorOverride>
                 <headTypeDef>Female_AverageNormal</headTypeDef>
-                <bodyTypeDef>Female</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
             <!-- Family -->
             <li Class="FCP.Core.CharacterRelationDefinition">
@@ -4136,7 +4136,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(210, 175, 145)</skinColorOverride>
                 <headTypeDef>Female_AverageNormal</headTypeDef>
-                <bodyTypeDef>Female</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
             <!-- Signature Weapon -->
             <li Class="FCP.Core.CharacterUniqueItemDefinition" MayRequire="Rick.FCP.BallisticWeapons">
@@ -4171,7 +4171,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(195, 160, 130)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
-                <bodyTypeDef>Male</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
         </definitions>
     </FCP.Core.CharacterDef>
@@ -4202,7 +4202,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(205, 170, 140)</skinColorOverride>
                 <headTypeDef>Female_AverageNormal</headTypeDef>
-                <bodyTypeDef>Female</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
         </definitions>
     </FCP.Core.CharacterDef>
@@ -4233,7 +4233,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(200, 165, 130)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
-                <bodyTypeDef>Male</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
             <!-- Traits -->
             <li Class="FCP.Core.CharacterTraitsDefinition">
@@ -4277,7 +4277,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(200, 165, 130)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
-                <bodyTypeDef>Male</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
         </definitions>
     </FCP.Core.CharacterDef>
@@ -4298,7 +4298,7 @@
                 <lastName />
                 <nickname>Squirrel</nickname>
                 <gender>Male</gender>
-                <age>13</age>
+                <age>12</age>
                 <developmentalStage>Child</developmentalStage>
             </li>
             <!-- Appearance -->
@@ -4308,7 +4308,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(195, 160, 130)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
-                <bodyTypeDef>Male</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
         </definitions>
     </FCP.Core.CharacterDef>
@@ -4329,7 +4329,7 @@
                 <lastName />
                 <nickname>Eclair</nickname>
                 <gender>Male</gender>
-                <age>13</age>
+                <age>12</age>
                 <developmentalStage>Child</developmentalStage>
             </li>
             <!-- Appearance -->
@@ -4339,7 +4339,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(190, 150, 120)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
-                <bodyTypeDef>Male</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
         </definitions>
     </FCP.Core.CharacterDef>
@@ -4640,7 +4640,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(195, 160, 125)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
-                <bodyTypeDef>Male</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
         </definitions>
     </FCP.Core.CharacterDef>
@@ -4759,7 +4759,7 @@
                 <lastName>Pacion</lastName>
                 <nickname>Derek Pacion</nickname>
                 <gender>Male</gender>
-                <age>15</age>
+                <age>12</age>
                 <developmentalStage>Child</developmentalStage>
             </li>
             <!-- Appearance -->
@@ -4769,7 +4769,7 @@
                 <beardDef>NoBeard</beardDef>
                 <skinColorOverride>(200, 165, 130)</skinColorOverride>
                 <headTypeDef>Male_AverageNormal</headTypeDef>
-                <bodyTypeDef>Male</bodyTypeDef>
+                <bodyTypeDef>Child</bodyTypeDef>
             </li>
         </definitions>
     </FCP.Core.CharacterDef>

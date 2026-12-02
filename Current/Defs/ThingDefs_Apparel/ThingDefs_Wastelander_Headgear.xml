@@ -17,6 +17,7 @@
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>8</Crafting>
             </skillRequirements>
@@ -51,6 +52,7 @@
             <texPath>Things/Apparel/Wasteland_Apparel/CombatArmor/FCP_Combat_Armor_Helmet_south</texPath>
         </graphicData>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
         </recipeMaker>
         <costList>
@@ -82,6 +84,7 @@
         </graphicData>
         <smeltable>false</smeltable>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
             <skillRequirements>
                 <Crafting>8</Crafting>
@@ -132,6 +135,7 @@
         </graphicData>
         <smeltable>false</smeltable>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
             <skillRequirements>
                 <Crafting>8</Crafting>
@@ -184,6 +188,7 @@
         </graphicData>
         <smeltable>false</smeltable>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
             <skillRequirements>
                 <Crafting>10</Crafting>
@@ -236,6 +241,7 @@
         </graphicData>
         <smeltable>false</smeltable>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_CombatArmorStandard</researchPrerequisite>
             <skillRequirements>
                 <Crafting>10</Crafting>
@@ -284,6 +290,7 @@
 
     <ThingDef ParentName="FCP_Hat_Makeable_Base" Name="FCP_Apparel_Officers_Cap_Base" Abstract="true">
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>5</Crafting>
             </skillRequirements>
@@ -331,6 +338,7 @@
         </graphicData>
         <smeltable>false</smeltable>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_MilitaryUniforms</researchPrerequisite>
             <skillRequirements>
                 <Crafting>6</Crafting>
@@ -381,6 +389,7 @@
         </graphicData>
         <smeltable>false</smeltable>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_MilitaryUniforms</researchPrerequisite>
             <skillRequirements>
                 <Crafting>8</Crafting>
@@ -434,6 +443,7 @@
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_CasualWear</researchPrerequisite>
             <skillRequirements>
                 <Crafting>4</Crafting>
@@ -482,6 +492,7 @@
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_CasualWear</researchPrerequisite>
             <skillRequirements>
                 <Crafting>6</Crafting>
@@ -532,6 +543,7 @@
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>4</Crafting>
             </skillRequirements>
@@ -590,6 +602,7 @@
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>4</Crafting>
             </skillRequirements>
@@ -647,6 +660,7 @@
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_CasualWear</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -693,6 +707,7 @@
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_CasualWear</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -745,6 +760,7 @@
             <Cloth>15</Cloth>
         </costList>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_CasualWear</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -794,6 +810,7 @@
             <Cloth>15</Cloth>
         </costList>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_CasualWear</researchPrerequisite>
             <skillRequirements>
                 <Crafting>2</Crafting>
