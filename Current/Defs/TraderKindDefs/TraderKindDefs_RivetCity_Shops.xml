@@ -132,6 +132,8 @@
                 <thingDefs>
                     <li>FCP_Gun_Laser_Pistol</li>
                     <li>FCP_Gun_Laser_Rifle</li>
+                    <li>FCP_Gun_Wattz_Laser</li>
+                    <li>FCP_Gun_Wattz_Laser_Auto</li>
                     <li>FCP_Gun_Plasma_Pistol</li>
                 </thingDefs>
             </li>
